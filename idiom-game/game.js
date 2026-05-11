@@ -257,7 +257,7 @@ function goStep2() {
 
 function goStep3() {
   if (answered) return;
-  helpClicks = 2; attemptsLeft = MAX_ATTEMPTS; // reset for options
+  helpClicks = 2; attemptsLeft = 1; // 三選一只給一次機會
   clearAllMarks();
   var q = pool[idx];
   $id('qBubble').innerHTML = '<span class="emoji-q">🤔</span> 哪一個才是正確成語？';
