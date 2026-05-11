@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>成語字典 — 成語小偵探</title>
+  <meta name="description" content="成語小偵探完整成語字典，收錄超過100個國小常用成語，包含解釋與生活化例句，適合國小三～六年級學習。">
+  <meta name="robots" content="index, follow">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .dict-container { max-width: 800px; margin: 0 auto; padding: 20px 16px 60px; }
+    .dict-container h1 { font-size: 1.6rem; color: #e85d75; text-align: center; margin-bottom: 6px; }
+    .dict-container .subtitle { text-align: center; color: #999; font-size: 0.9rem; margin-bottom: 24px; }
+    .cat-section { margin-bottom: 32px; }
+    .cat-section h2 { font-size: 1.2rem; color: #555; border-bottom: 2px solid #f0d0d8; padding-bottom: 6px; margin-bottom: 12px; }
+    .idiom-card {
+      background: #fff; border-radius: 12px; padding: 14px 16px; margin-bottom: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06); transition: box-shadow 0.2s;
+    }
+    .idiom-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.12); }
+    .idiom-card .head { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+    .idiom-card .word { font-size: 1.3rem; font-weight: 700; color: #333; }
+    .idiom-card .emoji { font-size: 1.4rem; }
+    .idiom-card .meaning { color: #666; font-size: 0.9rem; margin-bottom: 4px; }
+    .idiom-card .example { color: #999; font-size: 0.85rem; font-style: italic; }
+    .back-link { display: inline-block; margin-bottom: 8px; color: #999; font-size: 0.9rem; text-decoration: none; }
+    .back-link:hover { color: #e85d75; }
+    .toc { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-bottom: 24px; }
+    .toc a { color: #e85d75; text-decoration: none; font-size: 0.9rem; padding: 4px 12px; border: 1px solid #f0d0d8; border-radius: 20px; }
+    .toc a:hover { background: #fef0f3; }
+  </style>
+</head>
+<body>
+<div id="app">
+  <header class="game-header">
+    <h1 class="title">📚 成語字典</h1>
+    <p class="subtitle">全部100個初級成語，依分類整理</p>
+  </header>
+
+  <div class="dict-container">
+    <a href="index.html" class="back-link">← 回到遊戲</a>
+    <div class="toc">
+      <a href="#animal">🐾 動物類</a>
+      <a href="#nature">🌿 自然/物品類</a>
+      <a href="#number_body">🔢 數字/身體/人物類</a>
+    </div>
+    <div class="cat-section" id="animal">
+      <h2>🐾 動物類成語（43個）</h2>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🪨🐦🐦</span><span class="word">一石二鳥</span></div>
+        <div class="meaning">📖 做一件事，同時得到兩種好處。</div>
+        <div class="example">💬 我去市場買菜，<b>一石二鳥</b>，順便遇到好朋友。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐮🐮🐮🪶</span><span class="word">九牛一毛</span></div>
+        <div class="meaning">📖 比喻極大數量中的一小部分，微不足道。</div>
+        <div class="example">💬 這點錢對他來說只是<b>九牛一毛</b>。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">👤👤👤➡️🐯</span><span class="word">三人成虎</span></div>
+        <div class="meaning">📖 謠言說的人多了，就會讓人信以為真。</div>
+        <div class="example">💬 明明沒有的謠言，<b>三人成虎</b>，大家竟然都信了。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🧑‍🌾🪵🐇⏳</span><span class="word">守株待兔</span></div>
+        <div class="meaning">📖 不主動努力，妄想等待運氣降臨。</div>
+        <div class="example">💬 不要<b>守株待兔</b>等運氣，要主動去嘗試！</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐍✏️🦶</span><span class="word">畫蛇添足</span></div>
+        <div class="meaning">📖 做了多餘的事，反而把原來的弄糟了。</div>
+        <div class="example">💬 文章寫得很好，再加那段反而是<b>畫蛇添足</b>。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🎸🐮❓</span><span class="word">對牛彈琴</span></div>
+        <div class="meaning">📖 跟不懂的人講道理，白費力氣。</div>
+        <div class="example">💬 跟弟弟講數學簡直是<b>對牛彈琴</b>！</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐸🕳️🔭</span><span class="word">井底之蛙</span></div>
+        <div class="meaning">📖 比喻見識狹窄、目光短淺的人。</div>
+        <div class="example">💬 多看世界，不要做<b>井底之蛙</b>！</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐯➡️🐍</span><span class="word">虎頭蛇尾</span></div>
+        <div class="meaning">📖 做事有頭無尾，開始起勁後來馬虎了。</div>
+        <div class="example">💬 學鋼琴<b>虎頭蛇尾</b>，第一週認真後來就不練了。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐴🐴🐯🐯</span><span class="word">馬馬虎虎</span></div>
+        <div class="meaning">📖 做事草率、不仔細。</div>
+        <div class="example">💬 功課寫得<b>馬馬虎虎</b>，難怪老師叫你重寫。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🦊🐯👑</span><span class="word">狐假虎威</span></div>
+        <div class="meaning">📖 藉著有權勢的人來欺壓別人。</div>
+        <div class="example">💬 他<b>狐假虎威</b>，仗著哥哥是班長就欺負同學。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐑🔧🧱</span><span class="word">亡羊補牢</span></div>
+        <div class="meaning">📖 出了問題後想辦法補救，還不算太晚。</div>
+        <div class="example">💬 上次考差了，<b>亡羊補牢</b>，現在開始用功！</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🦩🐔🐔🐔</span><span class="word">鶴立雞群</span></div>
+        <div class="meaning">📖 一個人的才能或外貌在人群中特別突出。</div>
+        <div class="example">💬 她鋼琴彈得超好，在班上可說是<b>鶴立雞群</b>。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐦💥👏</span><span class="word">一鳴驚人</span></div>
+        <div class="meaning">📖 平時不表現，一表現就讓大家非常驚訝。</div>
+        <div class="example">💬 她平時不多話，上台演講<b>一鳴驚人</b>拿冠軍！</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐉✏️✨</span><span class="word">畫龍點睛</span></div>
+        <div class="meaning">📖 在關鍵處加上重要一筆，讓整體變得完美。</div>
+        <div class="example">💬 最後一段<b>畫龍點睛</b>，讓整篇都活了起來。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🏹💨🐦😰</span><span class="word">驚弓之鳥</span></div>
+        <div class="meaning">📖 受過驚嚇後，遇到一點動靜就非常害怕。</div>
+        <div class="example">💬 上次被狗咬，現在看到狗像<b>驚弓之鳥</b>。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🍷🏹🐍😨</span><span class="word">杯弓蛇影</span></div>
+        <div class="meaning">📖 因為錯覺而胡亂猜疑、自己嚇自己。</div>
+        <div class="example">💬 聽到聲音就以為有小偷，真是<b>杯弓蛇影</b>。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🦌👈🐴</span><span class="word">指鹿為馬</span></div>
+        <div class="meaning">📖 故意顛倒是非，把錯的說成對的。</div>
+        <div class="example">💬 明明你先動手還說人家欺負你，根本是<b>指鹿為馬</b>！</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">👴🐴💨🤔</span><span class="word">塞翁失馬</span></div>
+        <div class="meaning">📖 壞事不一定真的是壞事，說不定會變成好事。</div>
+        <div class="example">💬 沒考上第一志願也許是<b>塞翁失馬</b>呢。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">👨🐉❤️😱</span><span class="word">葉公好龍</span></div>
+        <div class="meaning">📖 表面說喜歡某樣東西，實際上並不真正喜歡。</div>
+        <div class="example">💬 他說喜歡狗但看到就躲，根本是<b>葉公好龍</b>。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐯➕🪽✨</span><span class="word">如虎添翼</span></div>
+        <div class="meaning">📖 強者再加上有力的幫助，變得更厲害。</div>
+        <div class="example">💬 哥哥本來就會打球，配上好教練更是<b>如虎添翼</b>。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐯🏔️➡️🚶</span><span class="word">調虎離山</span></div>
+        <div class="meaning">📖 用計謀引開對方，讓對方離開有利的位置。</div>
+        <div class="example">💬 他用<b>調虎離山</b>的方法把警衛引開，成功溜進校園。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐔💨🐕🦘</span><span class="word">雞飛狗跳</span></div>
+        <div class="meaning">📖 形容場面非常混亂，亂成一團。</div>
+        <div class="example">💬 下課時教室裡<b>雞飛狗跳</b>，超級吵。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐉✈️🦚💃</span><span class="word">龍飛鳳舞</span></div>
+        <div class="meaning">📖 形容書法筆勢生動有力，非常好看。</div>
+        <div class="example">💬 老師的毛筆字<b>龍飛鳳舞</b>，超有氣勢！</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐟👁️💎❓</span><span class="word">魚目混珠</span></div>
+        <div class="meaning">📖 用假的東西冒充真的，以次充好。</div>
+        <div class="example">💬 那家店<b>魚目混珠</b>，拿假貨當真品賣。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐦🎵🌸👃</span><span class="word">鳥語花香</span></div>
+        <div class="meaning">📖 形容春天的美好景色，鳥叫花開。</div>
+        <div class="example">💬 公園裡<b>鳥語花香</b>，散步好舒服。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐂🔪🔬</span><span class="word">牛刀小試</span></div>
+        <div class="meaning">📖 有大本領的人先在小事上展示一下。</div>
+        <div class="example">💬 這只是<b>牛刀小試</b>，他真正的實力還沒出來呢！</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐔🗡️🐒😨</span><span class="word">殺雞儆猴</span></div>
+        <div class="meaning">📖 處罰一個人來警告其他人，讓大家不敢犯錯。</div>
+        <div class="example">💬 老師<b>殺雞儆猴</b>，罰站小明後全班都安靜了。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐺😋🐯🍽️</span><span class="word">狼吞虎嚥</span></div>
+        <div class="meaning">📖 吃東西又急又快，大口大口地吞。</div>
+        <div class="example">💬 不要<b>狼吞虎嚥</b>，慢慢吃才健康！</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐉🔥🐯💪</span><span class="word">生龍活虎</span></div>
+        <div class="meaning">📖 形容精力旺盛、非常有活力的樣子。</div>
+        <div class="example">💬 小朋友們在操場上<b>生龍活虎</b>地跑來跑去。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐇💀🦊😢</span><span class="word">兔死狐悲</span></div>
+        <div class="meaning">📖 同類遭遇不幸，自己也會感到悲傷。</div>
+        <div class="example">💬 看到隔壁班被罵，我們也有點<b>兔死狐悲</b>的感覺。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐔🐕⬆️☁️</span><span class="word">雞犬升天</span></div>
+        <div class="meaning">📖 一個人得勢，連帶身邊的人都跟著發達。</div>
+        <div class="example">💬 哥哥成名後全家沾光，真是<b>雞犬升天</b>。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐕😱🧱⬆️</span><span class="word">狗急跳牆</span></div>
+        <div class="meaning">📖 人被逼急了，什麼事都做得出來。</div>
+        <div class="example">💬 不要逼他太緊，<b>狗急跳牆</b>就不好了。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐉⚔️🐯💥</span><span class="word">龍爭虎鬥</span></div>
+        <div class="meaning">📖 雙方實力相當，打得很激烈。</div>
+        <div class="example">💬 籃球比賽雙方<b>龍爭虎鬥</b>，好精彩！</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🕷️🕸️🐎👣</span><span class="word">蛛絲馬跡</span></div>
+        <div class="meaning">📖 隱約可尋的線索和痕跡。</div>
+        <div class="example">💬 偵探根據<b>蛛絲馬跡</b>找到了小偷。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🌳🐟🔍❌</span><span class="word">緣木求魚</span></div>
+        <div class="meaning">📖 用錯方法做事情，注定達不到目的。</div>
+        <div class="example">💬 不念書想考高分，根本是<b>緣木求魚</b>。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🤚🐑🚶</span><span class="word">順手牽羊</span></div>
+        <div class="meaning">📖 趁別人不注意時，順便拿走東西。</div>
+        <div class="example">💬 有人<b>順手牽羊</b>拿走了我的橡皮擦。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐦🐢✈️🏃</span><span class="word">笨鳥先飛</span></div>
+        <div class="meaning">📖 能力差的人怕落後，就比別人更早開始努力。</div>
+        <div class="example">💬 我資質普通，只好<b>笨鳥先飛</b>，提早準備考試。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">👤🐯😈</span><span class="word">為虎作倀</span></div>
+        <div class="meaning">📖 幫助壞人做壞事，當壞人的幫兇。</div>
+        <div class="example">💬 幫同學作弊就是<b>為虎作倀</b>，害人又害己。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐴💀🐎🐎🐎</span><span class="word">害群之馬</span></div>
+        <div class="meaning">📖 危害整個團體的人或事物。</div>
+        <div class="example">💬 那個搗蛋鬼真是班上的<b>害群之馬</b>。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐑🍼🙇</span><span class="word">羔羊跪乳</span></div>
+        <div class="meaning">📖 小羊跪著喝奶，比喻孝順父母、感恩報答。</div>
+        <div class="example">💬 <b>羔羊跪乳</b>的故事教我們要懂得孝順。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐦💀🏹📦</span><span class="word">鳥盡弓藏</span></div>
+        <div class="meaning">📖 事情成功之後，就把曾經出力的人拋棄。</div>
+        <div class="example">💬 老闆利用完員工就開除，真是<b>鳥盡弓藏</b>。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🥚💥🪨💔</span><span class="word">以卵擊石</span></div>
+        <div class="meaning">📖 不自量力，用弱小的力量去對抗強大的。</div>
+        <div class="example">💬 小個子跟大塊頭打架簡直是<b>以卵擊石</b>。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🪲✨🐚➡️🦗</span><span class="word">金蟬脫殼</span></div>
+        <div class="meaning">📖 用計謀巧妙地脫身，讓別人找不到。</div>
+        <div class="example">💬 小偷用<b>金蟬脫殼</b>的方法逃走了。</div>
+      </div>
+    </div>
+    <div class="cat-section" id="nature">
+      <h2>🌿 自然/物品類成語（29個）</h2>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🙉🔔🤫</span><span class="word">掩耳盜鈴</span></div>
+        <div class="meaning">📖 自己騙自己，做些沒用的事來掩蓋事實。</div>
+        <div class="example">💬 把考卷藏起來不給媽媽看，根本是<b>掩耳盜鈴</b>！</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">💧🪨⏰</span><span class="word">水滴石穿</span></div>
+        <div class="meaning">📖 只要有恆心持續努力，最後一定能成功。</div>
+        <div class="example">💬 每天練10分鐘，<b>水滴石穿</b>，半年後你一定會進步！</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🚶‍♂️🏔️↩️</span><span class="word">半途而廢</span></div>
+        <div class="meaning">📖 事情做到一半就放棄，沒有堅持到底。</div>
+        <div class="example">💬 學才藝不要<b>半途而廢</b>，堅持才有收穫。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🌺➕🌸✨</span><span class="word">錦上添花</span></div>
+        <div class="meaning">📖 在美好的事物上再加美好，好上加好。</div>
+        <div class="example">💬 她的房間已很漂亮，加這幅畫簡直<b>錦上添花</b>。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🍲💥⛵🔥</span><span class="word">破釜沉舟</span></div>
+        <div class="meaning">📖 下定決心，不給自己留退路，一定要成功。</div>
+        <div class="example">💬 他<b>破釜沉舟</b>辭職創業，決心要成功。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">👀🫐💧😌</span><span class="word">望梅止渴</span></div>
+        <div class="meaning">📖 用想像來滿足自己，暫時解決眼前的困難。</div>
+        <div class="example">💬 看著美食圖片<b>望梅止渴</b>，想像正在吃大餐。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🐎💨🌸👀</span><span class="word">走馬看花</span></div>
+        <div class="meaning">📖 匆匆看過，沒有仔細觀察或深入了解。</div>
+        <div class="example">💬 去博物館<b>走馬看花</b>逛一圈，什麼也沒學到。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🛡️⚔️❌</span><span class="word">自相矛盾</span></div>
+        <div class="meaning">📖 說的話或做的事前後互相牴觸。</div>
+        <div class="example">💬 說要減肥又買一大包零食，<b>自相矛盾</b>！</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">📄🗣️⚔️💨</span><span class="word">紙上談兵</span></div>
+        <div class="meaning">📖 只會空談理論，沒有實際行動的能力。</div>
+        <div class="example">💬 別再<b>紙上談兵</b>了，趕快動手做吧！</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">📦💎↩️</span><span class="word">買櫝還珠</span></div>
+        <div class="meaning">📖 沒有眼光，取捨不當，拿到次要卻丟了重要的。</div>
+        <div class="example">💬 送你遊戲機卻只要盒子，真是<b>買櫝還珠</b>。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">😰🌤️❓</span><span class="word">杞人憂天</span></div>
+        <div class="meaning">📖 過度擔心一些不會發生的事情。</div>
+        <div class="example">💬 別<b>杞人憂天</b>了，明天的考試認真準備就會過。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🎺🎺🎺😴</span><span class="word">濫竽充數</span></div>
+        <div class="meaning">📖 沒有真本事，混在人群裡假裝內行。</div>
+        <div class="example">💬 他根本不會唱歌，在合唱團只是<b>濫竽充數</b>。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">💧⬇️🪨🔍</span><span class="word">水落石出</span></div>
+        <div class="meaning">📖 事情經過調查，真相終於大白。</div>
+        <div class="example">💬 經過調查，真相終於<b>水落石出</b>了。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">❄️🎁🔥❤️</span><span class="word">雪中送炭</span></div>
+        <div class="meaning">📖 在別人最困難的時候給予幫助。</div>
+        <div class="example">💬 朋友生病時幫他補習，真是<b>雪中送炭</b>。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🔥➕🛢️💥</span><span class="word">火上加油</span></div>
+        <div class="meaning">📖 讓本來就嚴重的情況變得更糟。</div>
+        <div class="example">💬 弟弟已經在哭了，你還罵他，根本是<b>火上加油</b>。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">💨🌿🍃</span><span class="word">風吹草動</span></div>
+        <div class="meaning">📖 小小的動靜或變化，比喻輕微的變故。</div>
+        <div class="example">💬 考完試後，任何<b>風吹草動</b>都讓我緊張。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🚪👀🏔️</span><span class="word">開門見山</span></div>
+        <div class="meaning">📖 說話或寫文章直接了當，不拐彎抹角。</div>
+        <div class="example">💬 有話就<b>開門見山</b>說吧，不用繞圈子。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🍂🍁🤔</span><span class="word">一葉知秋</span></div>
+        <div class="meaning">📖 從一件小事就能看出整個趨勢的變化。</div>
+        <div class="example">💬 看到他在預習，<b>一葉知秋</b>就知道這次考試會很難。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🗡️🌿💪🔥</span><span class="word">披荊斬棘</span></div>
+        <div class="meaning">📖 克服困難，掃除前進路上的障礙。</div>
+        <div class="example">💬 創業路上<b>披荊斬棘</b>，終於成功了。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🧱🔨💡📖</span><span class="word">鑿壁偷光</span></div>
+        <div class="meaning">📖 家境貧困仍努力讀書，刻苦向學。</div>
+        <div class="example">💬 古人<b>鑿壁偷光</b>讀書的精神真令人佩服。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🌊🚣➡️</span><span class="word">順水推舟</span></div>
+        <div class="meaning">📖 順著情勢發展，趁機推動事情進行。</div>
+        <div class="example">💬 既然大家都同意了，就<b>順水推舟</b>開始吧。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">👐🌊💪</span><span class="word">推波助瀾</span></div>
+        <div class="meaning">📖 推動事情的發展，讓聲勢更大。</div>
+        <div class="example">💬 同學的加油聲<b>推波助瀾</b>，讓我們更有動力。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🏺⏳✨🎉</span><span class="word">大器晚成</span></div>
+        <div class="meaning">📖 真正有才能的人往往較晚才成功。</div>
+        <div class="example">💬 不用急，<b>大器晚成</b>，慢慢努力就會有成果。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🧑‍🎓🪢💇⚡</span><span class="word">懸梁刺股</span></div>
+        <div class="meaning">📖 為了學習不怕辛苦，用極端方法強迫自己清醒。</div>
+        <div class="example">💬 他用<b>懸梁刺股</b>的精神苦讀了一年。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🏹🦅🦅</span><span class="word">一箭雙鵰</span></div>
+        <div class="meaning">📖 做一件事，同時達到兩個目的。</div>
+        <div class="example">💬 去圖書館既能看書又能吹冷氣，真是<b>一箭雙鵰</b>。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🕳️🕳️📏✅</span><span class="word">井井有條</span></div>
+        <div class="meaning">📖 做事非常有秩序、有條理，不混亂。</div>
+        <div class="example">💬 她的書桌整理得<b>井井有條</b>。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🌺🌷🌼💫</span><span class="word">天花亂墜</span></div>
+        <div class="meaning">📖 說話誇大不實，說得很好聽卻不實際。</div>
+        <div class="example">💬 他說得<b>天花亂墜</b>，我才不信呢！</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🛏️❌🍚❌📖</span><span class="word">廢寢忘食</span></div>
+        <div class="meaning">📖 專心到連睡覺吃飯都忘了，非常投入。</div>
+        <div class="example">💬 他為了科展<b>廢寢忘食</b>地研究。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">👅😋📖💯</span><span class="word">津津有味</span></div>
+        <div class="meaning">📖 形容對某件事非常感興趣，興致濃厚。</div>
+        <div class="example">💬 弟弟看漫畫看得<b>津津有味</b>。</div>
+      </div>
+    </div>
+    <div class="cat-section" id="number_body">
+      <h2>🔢 數字/身體/人物類成語（28個）</h2>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🏋️✌️🎁</span><span class="word">一舉兩得</span></div>
+        <div class="meaning">📖 一個動作，得到兩種收穫。</div>
+        <div class="example">💬 運動<b>一舉兩得</b>，健康又開心！</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">👄👄👄🎵</span><span class="word">異口同聲</span></div>
+        <div class="meaning">📖 很多人說出同樣的話，意見完全一致。</div>
+        <div class="example">💬 全班<b>異口同聲</b>地說想出去玩。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🥇🧠📌</span><span class="word">先入為主</span></div>
+        <div class="meaning">📖 先聽到的說法會形成主見，不容易改變。</div>
+        <div class="example">💬 <b>先入為主</b>的印象很難改變。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">👀🔄💭🏃</span><span class="word">見異思遷</span></div>
+        <div class="meaning">📖 看到新奇的事物就想改變主意，沒有定見。</div>
+        <div class="example">💬 學才藝不要<b>見異思遷</b>，今天學鋼琴明天又想學吉他。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">⚖️❤️✨</span><span class="word">大公無私</span></div>
+        <div class="meaning">📖 處理事務非常公正，完全不為自己打算。</div>
+        <div class="example">💬 班長<b>大公無私</b>，誰犯錯都一樣處罰。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">💗💗💗🔄</span><span class="word">三心二意</span></div>
+        <div class="meaning">📖 形容人拿不定主意，猶豫不決。</div>
+        <div class="example">💬 做功課時不要<b>三心二意</b>，專心做完再看電視。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">👄👄👄🗣️🗣️🗣️🗣️</span><span class="word">七嘴八舌</span></div>
+        <div class="meaning">📖 很多人同時講話，場面吵雜混亂。</div>
+        <div class="example">💬 大家<b>七嘴八舌</b>地討論要去哪裡玩。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🛣️🛣️🛣️🛣️</span><span class="word">四通八達</span></div>
+        <div class="meaning">📖 交通非常便利，可以通達各個地方。</div>
+        <div class="example">💬 這個轉運站<b>四通八達</b>，轉車超方便。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">👁📄💨</span><span class="word">一目十行</span></div>
+        <div class="meaning">📖 形容閱讀速度非常快。</div>
+        <div class="example">💬 他看書<b>一目十行</b>，一本書一下就讀完了。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">⚖1000💇1</span><span class="word">千鈞一髮</span></div>
+        <div class="meaning">📖 情況非常危險緊急，比喻極危急的關頭。</div>
+        <div class="example">💬 差點被車撞到，真是<b>千鈞一髮</b>！</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">1⃣✨👑</span><span class="word">獨一無二</span></div>
+        <div class="meaning">📖 只有這一個，沒有第二個，非常特別。</div>
+        <div class="example">💬 每個人都是<b>獨一無二</b>的，不用跟別人比。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">😞⬇💨</span><span class="word">垂頭喪氣</span></div>
+        <div class="meaning">📖 因為失望或挫折而情緒低落的樣子。</div>
+        <div class="example">💬 考試考差了，他<b>垂頭喪氣</b>地走回家。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">😲👀😲👄</span><span class="word">目瞪口呆</span></div>
+        <div class="meaning">📖 非常驚訝，瞪大眼睛說不出話來。</div>
+        <div class="example">💬 看到魔術表演，全場小朋友都<b>目瞪口呆</b>。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">💃🕺🎉</span><span class="word">手舞足蹈</span></div>
+        <div class="meaning">📖 高興到手腳都動起來，形容非常開心。</div>
+        <div class="example">💬 聽到要去遊樂園，弟弟<b>手舞足蹈</b>跳來跳去。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">👄✅❤❌</span><span class="word">口是心非</span></div>
+        <div class="meaning">📖 嘴上說的和心裡想的不一樣。</div>
+        <div class="example">💬 他說不喜歡，其實<b>口是心非</b>，心裡超想要的。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">😊✨😄</span><span class="word">眉開眼笑</span></div>
+        <div class="meaning">📖 非常開心、笑容滿面的樣子。</div>
+        <div class="example">💬 收到生日禮物，她<b>眉開眼笑</b>，開心極了！</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">❤🌸💥</span><span class="word">心花怒放</span></div>
+        <div class="meaning">📖 心裡非常高興，好像花開了一樣。</div>
+        <div class="example">💬 聽到好消息，媽媽<b>心花怒放</b>，煮了一桌好菜。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">👄😲👅❌</span><span class="word">張口結舌</span></div>
+        <div class="meaning">📖 因為緊張或驚訝而說不出話來。</div>
+        <div class="example">💬 被老師點名，他<b>張口結舌</b>一句話都說不出來。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">😡🔴👂🔴</span><span class="word">面紅耳赤</span></div>
+        <div class="meaning">📖 因為害羞或生氣而臉和耳朵都變紅。</div>
+        <div class="example">💬 被同學笑話，她<b>面紅耳赤</b>地跑出教室。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">❤⬆😰</span><span class="word">提心吊膽</span></div>
+        <div class="meaning">📖 非常擔心、害怕，心情很不安。</div>
+        <div class="example">💬 考卷發下來時，我<b>提心吊膽</b>地不敢看分數。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">❤💓😱</span><span class="word">心驚膽跳</span></div>
+        <div class="meaning">📖 形容非常害怕、恐懼不安。</div>
+        <div class="example">💬 晚上的恐怖電影讓大家<b>心驚膽跳</b>。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🗣👍👍👍</span><span class="word">頭頭是道</span></div>
+        <div class="meaning">📖 說話或做事有條有理，很有道理。</div>
+        <div class="example">💬 他解釋數學題目<b>頭頭是道</b>，大家都聽懂了。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">👀⬆✋⬇</span><span class="word">眼高手低</span></div>
+        <div class="meaning">📖 要求很高，但自己能力不夠。</div>
+        <div class="example">💬 他想考第一名卻不讀書，真是<b>眼高手低</b>。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🦶👣🌏</span><span class="word">腳踏實地</span></div>
+        <div class="meaning">📖 做事穩健踏實，一步一腳印。</div>
+        <div class="example">💬 成功沒有捷徑，只能<b>腳踏實地</b>努力。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">💡🌈🚀</span><span class="word">異想天開</span></div>
+        <div class="meaning">📖 形容想法非常奇特、不切實際。</div>
+        <div class="example">💬 他想用紙做一艘太空船，真是<b>異想天開</b>。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🤝❤💪</span><span class="word">同心協力</span></div>
+        <div class="meaning">📖 大家一條心，共同合作努力。</div>
+        <div class="example">💬 全班<b>同心協力</b>，終於贏得大隊接力冠軍！</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🎯💯🎯💯</span><span class="word">百發百中</span></div>
+        <div class="meaning">📖 形容射擊或投籃非常準，每次都命中。</div>
+        <div class="example">💬 他投籃<b>百發百中</b>，是籃球隊的得分王。</div>
+      </div>
+      <div class="idiom-card">
+        <div class="head"><span class="emoji">🤝💎1000</span><span class="word">一諾千金</span></div>
+        <div class="meaning">📖 說話算話，答應的事比千金還貴重。</div>
+        <div class="example">💬 他說到做到，真是<b>一諾千金</b>的人。</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

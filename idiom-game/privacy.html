@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>隱私權政策 — 成語小偵探</title>
+  <link rel="canonical" href="https://idiom-game.netlify.app/privacy.html">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .privacy-container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 24px 20px 60px;
+      line-height: 1.9;
+      color: #333;
+    }
+    .privacy-container h1 { font-size: 1.6rem; color:#e85d75; margin-bottom:8px; }
+    .privacy-container h2 { font-size: 1.15rem; color:#444; margin-top:28px; border-bottom:2px solid #f0d0d8; padding-bottom:4px; }
+    .privacy-container p, .privacy-container li { font-size:0.95rem; }
+    .privacy-container a { color:#e85d75; }
+    .back-link { display:inline-block; margin-bottom:16px; color:#999; font-size:0.9rem; text-decoration:none; }
+    .back-link:hover { color:#e85d75; }
+  </style>
+</head>
+<body>
+<div id="app">
+  <header class="game-header">
+    <h1 class="title">🔍 成語小偵探</h1>
+    <p class="subtitle">隱私權政策</p>
+  </header>
+
+  <div class="privacy-container">
+    <a href="index.html" class="back-link">&larr; 回到遊戲</a>
+    <p style="color:#999;font-size:0.85rem">最後更新日期：2025 年 5 月 11 日</p>
+
+    <h2>1. 我們收集的資訊</h2>
+    <p>本網站（成語小偵探）本身不要求註冊，也不會主動收集任何個人資料（如姓名、Email、電話等）。</p>
+
+    <h2>2. Cookie 與第三方服務</h2>
+    <p>為提供更好的使用體驗與分析網站流量，本站使用了以下第三方服務，這些服務可能會使用 Cookie：</p>
+    <ul>
+      <li><strong>Google AdSense</strong>：本站顯示由 Google 提供的廣告。Google 會使用 Cookie 來放送更相關的廣告。使用者可以透過 <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google 廣告設定</a> 管理廣告偏好。</li>
+      <li><strong>Google Analytics 4 (GA4)</strong>：本站使用 GA4 來了解訪客如何使用網站，收集的資料為匿名化統計資訊（如瀏覽頁面、停留時間、裝置類型等），無法識別個人身分。</li>
+    </ul>
+    <p>您可以在瀏覽器設定中管理或停用 Cookie。請注意，停用 Cookie 可能會影響部分功能。</p>
+
+    <h2>3. Cookie 同意</h2>
+    <p>首次造訪本站時，您會看到 Cookie 同意提示。點選「我同意」表示您接受本站使用上述 Cookie 進行廣告投放與流量分析。您可以隨時在本頁下方點選「撤回 Cookie 同意」來取消授權。</p>
+
+    <h2>4. 資訊安全</h2>
+    <p>本站採用靜態網站託管（Netlify），所有內容以 HTTPS 加密傳輸。本站不會將任何資料分享或出售給第三方。</p>
+
+    <h2>5. 兒童隱私</h2>
+    <p>本站主要對象為國小中年級以上學童，內容為成語學習遊戲，不包含不適合兒童的內容。我們遵守兒童網路隱私保護相關規範，不會刻意收集 13 歲以下兒童的個人資料。</p>
+
+    <h2>6. 聯絡我們</h2>
+    <p>如有任何隱私相關問題，請來信：<a href="mailto:hello@idiom-game.netlify.app">hello@idiom-game.netlify.app</a></p>
+
+    <h2>7. 政策更新</h2>
+    <p>我們可能會不時更新本隱私權政策。更新後會在此頁面公布，請定期查看。</p>
+
+    <hr style="margin:32px 0;border-color:#eee;">
+    <button id="revoke-consent" style="background:#e85d75;color:#fff;border:none;padding:10px 20px;border-radius:8px;cursor:pointer;font-size:0.9rem;">撤回 Cookie 同意</button>
+    <p id="consent-msg" style="margin-top:8px;color:#999;font-size:0.85rem;"></p>
+  </div>
+</div>
+<script>
+  document.getElementById('revoke-consent').addEventListener('click', function() {
+    localStorage.removeItem('cookie-consent');
+    document.getElementById('consent-msg').textContent = '已撤回同意。重新整理頁面後將再次顯示 Cookie 提示。';
+  });
+</script>
+</body>
+</html>
